@@ -42,6 +42,6 @@ The main aim is to explore how machine learning can help improve awareness and d
 
 Author
 
-Pragathi Reddy
+Pragathi
 
 Computer Science and Engineering Student | 2027 Graduate
